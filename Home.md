@@ -1,5 +1,6 @@
 ## Установка
 **Для установки данного репозитория вам необходимо:**
+### Windows
 1. Клонировать репозиторий командой `git clone https://github.com/ponfertato/Minecraft-Stuff.git` в удобное для вас место
 2. Удалить оригинальные папки по пути `<ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft` (папки _config_, _mods_, _resourcepacks_ и _shaderpacks_)
 2. Создать символьный ссылки на папки:
