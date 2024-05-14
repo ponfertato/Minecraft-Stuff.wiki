@@ -8,6 +8,7 @@
   *  _mods_: `mklink /D <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft\mods <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\mods`
   *  _resourcepacks_: `mklink /D <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft\resourcepacks <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\resourcepacks`
   *  _shaderpacks_: `mklink /D <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft\shaderpacks <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\shaderpacks`
+  *  _texturepacks_: `mklink /D <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft\texturepacks <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\texturepacks`
 
 ### Linux
 #### Flatpak
@@ -19,6 +20,7 @@
   *  _mods_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\mods <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft`
   *  _resourcepacks_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\resourcepacks <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft `
   *  _shaderpacks_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\shaderpacks <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft`
+  *  _texturepacks_: `ln -s <ПУТЬ К ПАПКЕ РЕПОЗИТОРИЯ>\texturepacks <ПУТЬ К ПАПКЕ MINECRAFT>\.minecraft`
 
 **ВАЖНО!** Если ваш репозиторий находится не внутри контейнера вам необходимо выдать разрешение на использование папки вручную!!!
 
